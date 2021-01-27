@@ -1,6 +1,6 @@
-# PROJECT OVERVIEW 
+# PROJECT OVERVIEW
 
-## A. DEFINING THE PROJECT 
+## A. DEFINING THE PROJECT
 
 - [ ] **Project Summary**
 
@@ -8,11 +8,11 @@
 
 **Project name:** Stock Price Prediction
 
-**Team Members:** 
+**Team Members:**
+
 - Kwong Tung Nan
 - Lim Zi Feng
 - Yap Zhong Heng
-
 
 - [ ] **Objectives:**
 
@@ -21,92 +21,87 @@
 - [insert]
 - [insert]
 
+## B. PLANNING THE PROJECT
 
-
-##  B. PLANNING THE PROJECT 
-
-- [x]  **Project Management Life-Cycle**
+- [x] **Project Management Life-Cycle**
 
 ### Work Breakdown Structure (WBS)
+
 ![Work Breakdown Structure (WBS)](https://i.imgur.com/xPYSfWB.jpg)
 
 ### Gantt Chart
+
 ![Gantt Chart](https://i.imgur.com/uO7llWw.png)
 
 - [ ] **Risk Identification Chart** (Quality, Cost, Time)
 
 | Control Element | What is likely to go wrong? | How and when will I know? | What will I do about it? |
-|-----------------|-----------------------------|---------------------------|--------------------------|
+| --------------- | --------------------------- | ------------------------- | ------------------------ |
 | Quality         |                             |                           |                          |
 | Cost            |                             |                           |                          |
 | Time            |                             |                           |                          |
 
+- [x] **Responsibility Assignment Matrices (RAM) :**
+      ![Responsibility Assignment Matrix (RAM)](https://i.imgur.com/n6h9Cbo.jpg)
 
-- [x]  **Responsibility Assignment Matrices (RAM) :**
-![Responsibility Assignment Matrix (RAM)](https://i.imgur.com/n6h9Cbo.jpg)
-- [Insert List for each of the members for their Roles and Responsibilities).]
+- Roles and Responsibilities
+  Please refer to [the wiki sub-page](https://github.com/henryyap12/stockprice/wiki/Roles-and-Responsibilities).
 
-
-- [ ]  **Project Planning Summary:**
+- [ ] **Project Planning Summary:**
 
 | Modules/Components | Budget | Schedule | Responsibility |
-|--------------------|--------|----------|----------------|
+| ------------------ | ------ | -------- | -------------- |
 |                    |        |          |                |
 
+## C. IMPLEMENTING THE PROJECT PLAN
 
-## C.  IMPLEMENTING THE PROJECT PLAN 
-
-- [ ]  **Deliverables:**
+- [ ] **Deliverables:**
 
 - [insert] Define specific completed deliverables by the end of the project.
 - [insert]
 - [insert]
 
-- [ ]   **Tasks and Estimated Costs**
+- [ ] **Tasks and Estimated Costs**
 
-| Task | Estimated Costs | Notes |
-|------|-----------------|-------|
-|Furniture|$1,000| |
-|Decorations|$250|*wall art*|
-|**TOTAL**|**$1,250**|*estimated*|
+| Task        | Estimated Costs | Notes       |
+| ----------- | --------------- | ----------- |
+| Furniture   | $1,000          |             |
+| Decorations | $250            | _wall art_  |
+| **TOTAL**   | **$1,250**      | _estimated_ |
 
-
-- [ ]   **Milestone Chart**
+- [ ] **Milestone Chart**
 
 | Milestone | Scheduled Completion | Actual Completion |
-|-----------|----------------------|-------------------|
+| --------- | -------------------- | ----------------- |
 |           |                      |                   |
 
-
-## D.  EXECUTING THE PROJECT
+## D. EXECUTING THE PROJECT
 
 **Project Design and coding**
-- [ ]   [INSERT your Design - Diagrams]
+
+- [ ] [INSERT your Design - Diagrams]
 
 ![Coding](https://d2h0cx97tjks2p.cloudfront.net/blogs/wp-content/uploads/sites/2/2020/07/python-project-real-time-face-mask-detection.jpg)
 
-- [ ]   [INSERT your coding - screen capture of your coding]
+- [ ] [INSERT your coding - screen capture of your coding]
 
 ![Coding](https://codinglab.jp/wp-content/uploads/2018/05/python.png)
 
-
 **Project Result**
-- [ ]   [INSERT your output or result from your project]
 
+- [ ] [INSERT your output or result from your project]
 
-## E.  COMPLETING THE PROJECT
+## E. COMPLETING THE PROJECT
 
 **Closing Checklist**
-- [ ]   i. [INSERT Acceptance/Project Completion Form Sign-Off (insert FORM)]
-- [ ]   ii. [INSERT Lessons Learned Document (insert DOC)]
-- [ ]   iii. [INSERT Final Project Report (insert REPORT))]
-- [ ]   iv. [IClose Contract (insert CONTRACT))]
 
+- [ ] i. [INSERT Acceptance/Project Completion Form Sign-Off (insert FORM)]
+- [ ] ii. [INSERT Lessons Learned Document (insert DOC)]
+- [ ] iii. [INSERT Final Project Report (insert REPORT))]
+- [ ] iv. [IClose Contract (insert CONTRACT))]
 
-## F.   PROJECT PRESENTATION 
-- [ ]  [Embed youtube video] or [insert your youtube video link like the example below]
+## F. PROJECT PRESENTATION
+
+- [ ] [Embed youtube video] or [insert your youtube video link like the example below]
 
 [![Ideaku](https://img.youtube.com/vi/1ByNYN1LQAI/0.jpg)](http://www.youtube.com/watch?v=1ByNYN1LQAI "Ideaku")
-
-
-
