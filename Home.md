@@ -6,13 +6,12 @@
 
 **Customer:** [insert]
 
-**Project name:** [insert]
+**Project name:** Stock Price Prediction
 
 **Team Members:** 
-- [insert Project Manager]
-- [insert Member Name]
-- [insert Member Name]
-- [insert Member Name]
+- Kwong Tung Nan
+- Lim Zi Feng
+- Yap Zhong Heng
 
 
 - [ ] **Objectives:**
