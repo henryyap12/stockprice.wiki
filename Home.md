@@ -42,10 +42,10 @@
 | Time            |                             |                           |                          |
 
 
-- [ ]  **Responsibility Assignment Matrices (RAM) :**
-- [insert RAM Table include Resource Responsibility, Task/Deliverable (attach a Screen capture of the table).]
+- [x]  **Responsibility Assignment Matrices (RAM) :**
+![Responsibility Assignment Matrix (RAM)](https://i.imgur.com/n6h9Cbo.jpg)
 - [Insert List for each of the members for their Roles and Responsibilities).]
-	
+
 
 - [ ]  **Project Planning Summary:**
 
