@@ -33,13 +33,13 @@
 
 ![Gantt Chart](https://i.imgur.com/uO7llWw.png)
 
-- [ ] **Risk Identification Chart** (Quality, Cost, Time)
+- [x] **Risk Identification Chart** (Quality, Cost, Time)
 
-| Control Element | What is likely to go wrong? | How and when will I know? | What will I do about it? |
-| --------------- | --------------------------- | ------------------------- | ------------------------ |
-| Quality         |                             |                           |                          |
-| Cost            |                             |                           |                          |
-| Time            |                             |                           |                          |
+| Control Element | What is likely to go wrong?                | How and when will I know?               | What will I do about it?                                        |
+| --------------- | ------------------------------------------ | --------------------------------------- | --------------------------------------------------------------- |
+| Quality         | Project does not meet quality requirements | Via unit testing on every stage         | Optimize algorithm                                              |
+| Cost            | Project exceeds cost                       | When we are down to our last RM 1000.00 | Assess system quality, and if it reaches place funds for stocks |
+| Time            | Project does not deliver on time           | On every checkpoint dates & milestones  | Employ more people                                              |
 
 - [x] **Responsibility Assignment Matrices (RAM) :**
       ![Responsibility Assignment Matrix (RAM)](https://i.imgur.com/n6h9Cbo.jpg)
@@ -47,11 +47,11 @@
 - Roles and Responsibilities
   Please refer to [the wiki sub-page](https://github.com/henryyap12/stockprice/wiki/Roles-and-Responsibilities).
 
-- [ ] **Project Planning Summary:**
+- [x] **Project Planning Summary:**
 
-| Modules/Components | Budget | Schedule | Responsibility |
-| ------------------ | ------ | -------- | -------------- |
-|                    |        |          |                |
+| Modules/Components            | Budget     | Schedule                  | Responsibility                                     |
+| ----------------------------- | ---------- | ------------------------- | -------------------------------------------------- |
+| Stock Price Prediction Module | RM 5000.00 | 12 Oct 2020 - 15 Jan 2021 | Yap Zhong Heng (Main), Kwong Tung Nan, Lim Zi Feng |
 
 ## C. IMPLEMENTING THE PROJECT PLAN
 
