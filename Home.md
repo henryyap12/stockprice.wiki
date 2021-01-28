@@ -87,7 +87,7 @@
 
 - 
 
-![image2](https://imgur.com/a/njvZK9k.JPG)
+![image2](https://imgur.com/a/njvZK9k.png)
 
 
 **Project Result**
