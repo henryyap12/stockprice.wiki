@@ -99,7 +99,7 @@
 **Closing Checklist**
 
 - [x] i. Acceptance / Project Completion Form Sign-Off
-      ![Acceptance/Project Completion Form Sign-Off]()
+      ![Acceptance/Project Completion Form Sign-Off](https://imgur.com/undefined.JPG)
 - [x] ii. Lessons Learned Document
       ![Lessons Learned Document](https://i.imgur.com/w0dQNcb.jpg)
 - [x] iii. Final Project Report
