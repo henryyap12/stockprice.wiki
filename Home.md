@@ -54,20 +54,23 @@
 
 ## C. IMPLEMENTING THE PROJECT PLAN
 
-- [ ] **Deliverables:**
+### Requirements
 
 - **Hardware Requirement:**
   For the hardware, our group uses the laptop which consists of intel core i7 and 12GB RAM to conduct our project.
 - **Software Requirement:**
   For the software, our group used python programming language to implement the code for intelligent module in recognizing car plate and PHP programming language to design the website and database connection.
-- **Outcomes of the system:**
-  2 main steps will be applied in our system, which is processing of data and comparison of data. Firstly, we collect the stock price dataset and preprocess it. In this process, we will do the feature extraction and data normalization to do classifier the data. In the end, create a platform about analysis and comparison of data for customers to understand when and what stocks can be purchased for the growth of their investment.
 
-| Task        | Estimated Costs | Notes       |
-| ----------- | --------------- | ----------- |
-| Furniture   | $1,000          |             |
-| Decorations | $250            | _wall art_  |
-| **TOTAL**   | **$1,250**      | _estimated_ |
+- [x] **Deliverables:**
+
+- 2 main steps will be applied in our system, which is processing of data and comparison of data. Firstly, we collect the stock price dataset and preprocess it. In this process, we will do the feature extraction and data normalization to do classifier the data.
+- In the end, we created a platform about analysis and comparison of data for customers to understand when and what stocks can be purchased for the growth of their investment.
+
+| Task              | Estimated Costs | Notes    |
+| ----------------- | --------------- | -------- |
+| Purchase Computer | $5,000          |          |
+| Office Utilities  | $250            |          |
+| **TOTAL**         | **$5,250**      | _actual_ |
 
 - [x] **Milestone Chart**
 
