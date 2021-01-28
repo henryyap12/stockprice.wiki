@@ -99,7 +99,8 @@
 - [x] ii. Lessons Learned Document
 ![Lessons Learned Document](https://i.imgur.com/w0dQNcb.jpg)
 - [ ] iii. [INSERT Final Project Report (insert REPORT))]
-- [ ] iv. [IClose Contract (insert CONTRACT))]
+- [ ] iv. [Close Contract (insert CONTRACT))]
+![Close Contract Document](https://imgur.com/cAA57yR)
 
 ## F. PROJECT PRESENTATION
 
