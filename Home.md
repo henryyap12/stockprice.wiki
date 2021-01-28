@@ -4,7 +4,7 @@
 
 - [ ] **Project Summary**
 
-**Customer:** [insert]
+**Customer:** Investors
 
 **Project name:** Stock Price Prediction
 
@@ -16,10 +16,9 @@
 
 - [ ] **Objectives:**
 
-- Break out the project goal into more specific objectives
-- [insert]
-- [insert]
-- [insert]
+- Aim to predict the future value of the financial stocks of a company
+- Aim to predict the stock market to achieve the defined metrics
+- Aim to help the investors to understand when and what stocks can be purchased for the growth of their investment
 
 ## B. PLANNING THE PROJECT
 
