@@ -87,10 +87,7 @@
 
 - 
 
-
-
-- [ ] [INSERT your coding - screen capture of your coding]
-![image2](https://imgur.com/a/njvZK9k)
+![image2](https://imgur.com/a/njvZK9k.JPG)
 
 
 **Project Result**
