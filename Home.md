@@ -87,7 +87,7 @@
 
 - 
 
-![image2](https://imgur.com/a/njvZK9k.png)
+![image2](https://imgur.com/pj9cn2Y.png)
 
 
 **Project Result**
@@ -99,7 +99,7 @@
 **Closing Checklist**
 
 - [x] i. Acceptance / Project Completion Form Sign-Off
-      ![Acceptance/Project Completion Form Sign-Off](https://imgur.com/pj9cn2Y.JPG)
+      ![Acceptance/Project Completion Form Sign-Off]()
 - [x] ii. Lessons Learned Document
       ![Lessons Learned Document](https://i.imgur.com/w0dQNcb.jpg)
 - [x] iii. Final Project Report
