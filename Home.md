@@ -87,11 +87,11 @@
 
 - 
 
-![Coding](https://d2h0cx97tjks2p.cloudfront.net/blogs/wp-content/uploads/sites/2/2020/07/python-project-real-time-face-mask-detection.jpg)
+
 
 - [ ] [INSERT your coding - screen capture of your coding]
 
-![sample](misc/2.JPG)
+
 
 **Project Result**
 
