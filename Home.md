@@ -89,10 +89,10 @@
 
 ![image2](https://imgur.com/pj9cn2Y.png)
 
-![image2](https://imgur.com/AP5S0xo.jpg)
+
 **Project Result**
 
-- [ ] [INSERT your output or result from your project]
+![image2](https://imgur.com/AP5S0xo.jpg)
 
 ## E. COMPLETING THE PROJECT
 
