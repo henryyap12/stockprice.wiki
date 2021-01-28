@@ -2,7 +2,7 @@
 
 ## A. DEFINING THE PROJECT
 
-- [ ] **Project Summary**
+- [x] **Project Summary**
 
 **Customer:** Investors
 
@@ -14,7 +14,7 @@
 - Lim Zi Feng
 - Yap Zhong Heng
 
-- [ ] **Objectives:**
+- [x] **Objectives:**
 
 - Aim to predict the future value of the financial stocks of a company
 - Aim to predict the stock market to achieve the defined metrics
@@ -57,11 +57,11 @@
 - [ ] **Deliverables:**
 
 - **Hardware Requirement:**
-For the hardware, our group uses the laptop which consists of intel core i7 and 12GB RAM to conduct our project.
+  For the hardware, our group uses the laptop which consists of intel core i7 and 12GB RAM to conduct our project.
 - **Software Requirement:**
-For the software, our group used python programming language to implement the code for intelligent module in recognizing car plate and PHP programming language to design the website and database connection.
+  For the software, our group used python programming language to implement the code for intelligent module in recognizing car plate and PHP programming language to design the website and database connection.
 - **Outcomes of the system:**
-2 main steps will be applied in our system, which is processing of data and comparison of data. Firstly, we collect the stock price dataset and preprocess it. In this process, we will do the feature extraction and data normalization to do classifier the data. In the end, create a platform about analysis and comparison of data for customers to understand when and what stocks can be purchased for the growth of their investment.
+  2 main steps will be applied in our system, which is processing of data and comparison of data. Firstly, we collect the stock price dataset and preprocess it. In this process, we will do the feature extraction and data normalization to do classifier the data. In the end, create a platform about analysis and comparison of data for customers to understand when and what stocks can be purchased for the growth of their investment.
 
 | Task        | Estimated Costs | Notes       |
 | ----------- | --------------- | ----------- |
@@ -69,11 +69,14 @@ For the software, our group used python programming language to implement the co
 | Decorations | $250            | _wall art_  |
 | **TOTAL**   | **$1,250**      | _estimated_ |
 
-- [ ] **Milestone Chart**
+- [x] **Milestone Chart**
 
-| Milestone | Scheduled Completion | Actual Completion |
-| --------- | -------------------- | ----------------- |
-|           |                      |                   |
+| Milestone                     | Scheduled Completion | Actual Completion |
+| ----------------------------- | -------------------- | ----------------- |
+| Project Concept & Initiation  | 23 Oct 2020          | 23 Oct 2020       |
+| Project Definition & Planning | 27 Nov 2020          | 27 Nov 2020       |
+| Project Launch & Execution    | 29 Dec 2020          | 29 Dec 2020       |
+| Project Completion            | 15 Jan 2021          | 15 Jan 2021       |
 
 ## D. EXECUTING THE PROJECT
 
@@ -96,12 +99,13 @@ For the software, our group used python programming language to implement the co
 **Closing Checklist**
 
 - [x] i. Acceptance / Project Completion Form Sign-Off
-![Acceptance/Project Completion Form Sign-Off](https://i.imgur.com/gTjDzZ9.jpg)
+      ![Acceptance/Project Completion Form Sign-Off](https://i.imgur.com/gTjDzZ9.jpg)
 - [x] ii. Lessons Learned Document
-![Lessons Learned Document](https://i.imgur.com/w0dQNcb.jpg)
-- [ ] iii. [INSERT Final Project Report (insert REPORT))]
-- [ ] iv. Close Contract
-![Close Contract Document](https://i.imgur.com/JASyVmI.png)
+      ![Lessons Learned Document](https://i.imgur.com/w0dQNcb.jpg)
+- [x] iii. Final Project Report
+      Please refer to [the wiki sub-page](https://github.com/henryyap12/stockprice/wiki/Final-Report).
+- [x] iv. Close Contract
+      ![Close Contract Document](https://i.imgur.com/JASyVmI.png)
 
 ## F. PROJECT PRESENTATION
 
