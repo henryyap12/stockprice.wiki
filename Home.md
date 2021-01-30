@@ -109,4 +109,4 @@
 ## F. PROJECT PRESENTATION
 
 
-[![Video](https://img.youtube.com/vi/1ByNYN1LQAI/0.jpg)](https://youtu.be/WOmRUUMwLbs "Video")
+[![Video](https://imgur.com/o9AzPzl.jpg)](https://youtu.be/WOmRUUMwLbs "Video")
